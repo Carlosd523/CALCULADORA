@@ -5,5 +5,5 @@ using namespace std;
 int main() {
 	Matriz matriz = construirMatriz();
 	Matriz* m = &matriz;
-	dibujarMatriz(m);
+	m->dibujarMatriz();
 }

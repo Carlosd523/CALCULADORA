@@ -18,6 +18,9 @@ public:
 	// Constructor por parámetros
 	Matriz(int filas, int columnas);
 
+	// Dibujar matriz
+	void dibujarMatriz();
+
 	// Métodos get
 	int getFilas() const;
 	int getColumnas() const;
