@@ -127,12 +127,14 @@
     <ClCompile Include="Funciones.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="Matriz.cpp" />
+    <ClCompile Include="Sistema.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Excepciones.h" />
     <ClInclude Include="Funciones.h" />
     <ClInclude Include="Matriz.h" />
     <ClInclude Include="resource.h" />
+    <ClInclude Include="Sistema.h" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="Calculadora.rc" />
