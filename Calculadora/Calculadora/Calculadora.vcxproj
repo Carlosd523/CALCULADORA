@@ -123,7 +123,19 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Excepciones.cpp" />
+    <ClCompile Include="Funciones.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="Matriz.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Excepciones.h" />
+    <ClInclude Include="Funciones.h" />
+    <ClInclude Include="Matriz.h" />
+    <ClInclude Include="resource.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Calculadora.rc" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
