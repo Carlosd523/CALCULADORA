@@ -73,9 +73,9 @@ Matriz construirMatriz() {
 	// --- Variables ---
 	int columnas = 0, filas = 0;
 
-	cout << "Numero de filas (1 - 20): ";
+	cout << "Número de filas (1 - 20): ";
 	validacionInt(filas, 1, 20);
-	cout << "Numero de columnas (1 - 20): ";
+	cout << "Número de columnas (1 - 20): ";
 	validacionInt(columnas, 1, 20);
 
 	Matriz matriz_nueva = Matriz(filas, columnas);
