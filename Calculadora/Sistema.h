@@ -11,7 +11,7 @@ private:
 	std::list<Matriz> matrices;
 
 public:
-	// Método 1
+	// MÃ©todo 1
 	void agregarMatriz();
 };
 

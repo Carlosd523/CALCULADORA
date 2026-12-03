@@ -3,7 +3,7 @@
 #include <cctype>
 #include <limits>
 
-// Funci髇 01 - Valida la entrada de un dato tipo int
+// Funci贸n 01 - Valida la entrada de un dato tipo int
 void validacionInt(int& num, int min, int max) {
 	bool validacion = false;
 	do {
@@ -32,7 +32,7 @@ void validacionInt(int& num, int min, int max) {
 	} while (!validacion);
 }
 
-// Funci髇 02 - Valida la entrada de un dato tipo double
+// Funci贸n 02 - Valida la entrada de un dato tipo double
 void validacionDouble(double& num, double min, double max) {
 	bool validacion = false;
 	do {
@@ -61,21 +61,21 @@ void validacionDouble(double& num, double min, double max) {
 	} while (!validacion);
 }
 
-// Funci髇 03 - Limpia la pantalla.
+// Funci贸n 03 - Limpia la pantalla.
 void limpiarPantalla() {
 	cout << "Presione Enter para continuar...";
 	cin.clear();
 	system("cls");
 }
 
-// Funci髇 04 - Construye la matriz
+// Funci贸n 04 - Construye la matriz
 Matriz construirMatriz() {
 	// --- Variables ---
 	int columnas = 0, filas = 0;
 
-	cout << "N鷐ero de filas (1 - 20): ";
+	cout << "N煤mero de filas (1 - 20): ";
 	validacionInt(filas, 1, 20);
-	cout << "N鷐ero de columnas (1 - 20): ";
+	cout << "N煤mero de columnas (1 - 20): ";
 	validacionInt(columnas, 1, 20);
 
 	Matriz matriz_nueva = Matriz(filas, columnas);

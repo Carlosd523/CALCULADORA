@@ -15,13 +15,13 @@ public:
 	// Constructor por defecto
 	Matriz();
 
-	// Constructor por par·metros
+	// Constructor por par√°metros
 	Matriz(int filas, int columnas);
 
 	// Dibujar matriz
 	void dibujarMatriz();
 
-	// MÈtodos get
+	// M√©todos get
 	int getFilas() const;
 	int getColumnas() const;
 

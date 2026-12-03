@@ -1,7 +1,7 @@
 #include "Excepciones.h"
 
 DatoFueraDelRango::DatoFueraDelRango(double dato, double min, double max) {
-	mensaje = "El dato proporcionado está afuera del rango. Rango actual: (" + to_string(min) + ", " + to_string(max)
+	mensaje = "El dato proporcionado estÃ¡ afuera del rango. Rango actual: (" + to_string(min) + ", " + to_string(max)
 		+ "). Dato actual: " + to_string(dato);
 }
 
@@ -10,7 +10,7 @@ const char* DatoFueraDelRango::what() const noexcept {
 }
 
 DatoInvalido::DatoInvalido() {
-	mensaje = "El dato proporcionado es un string y solamente se permiten números";
+	mensaje = "El dato proporcionado es un string y solamente se permiten nÃºmeros";
 }
 
 const char* DatoInvalido::what() const noexcept {

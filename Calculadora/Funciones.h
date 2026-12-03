@@ -4,16 +4,16 @@
 #include "Excepciones.h"
 #include "Matriz.h"
 
-// Funci髇 01 - Validar la entrada de un dato tipo int
+// Funci贸n 01 - Validar la entrada de un dato tipo int
 void validacionInt(int& num, int min, int max);
 
-// Funci髇 02 - Valida la entrada de un dato tipo double
+// Funci贸n 02 - Valida la entrada de un dato tipo double
 void validacionDouble(double& num, double min, double max);
 
-// Funci髇 03 - Limpiar la pantalla.
+// Funci贸n 03 - Limpiar la pantalla.
 void limpiarPantalla();
 
-// Funci髇 04 - Construye la matriz
+// Funci贸n 04 - Construye la matriz
 Matriz construirMatriz();
 
 #endif
