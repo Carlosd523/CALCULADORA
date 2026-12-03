@@ -1,2 +1,2 @@
 # CALCULADORA
-Proyecto personal en el cual planeo hacer una calculadora que me ayude a entender las matemáticas y practicar mis habilidades de codificación
+Proyecto grupal en el cual planeamos hacer una calculadora que nos ayude a entender las matemáticas y practicar nuestras habilidades de codificación.
